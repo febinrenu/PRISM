@@ -36,6 +36,9 @@
 
 ---
 
+> Case study: [febin-renu.vercel.app/work/prism](https://febin-renu.vercel.app/work/prism)  
+> Part of the portfolio of [Febin K Renu](https://febin-renu.vercel.app).
+
 ## Contents
 
 1. [Why PRISM exists](#why-prism-exists)
